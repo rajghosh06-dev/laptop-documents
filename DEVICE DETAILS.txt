@@ -1,0 +1,68 @@
+DEVICE DETAILS:
+I have a DELL INSPIRON 14 5430 Laptop (Non-Copilot+ PC). Here are it's details just remember it!
+Model: Inspiron 14 5430
+
+Specs include:
+Processor : 13th Gen Intel® Core™ i5-1335U (12MB Cache, up to 4.60 GHz) [in device System it displays -> 13th Gen Intel(R) Core(TM) i5-1335U (1.30 GHz)]
+Memory (RAM) : 16GB LPDDR5, 2×8GB, 4800MHz (Onboard) [in System it displays -> 16.0 GB (15.7 GB usable)]
+Storage : 1TB M.2 PCIe NVMe Solid State Drive
+Graphics : Intel® Iris Xe Graphics (in Settings->System->About it shows 128MB)
+Display : 14.0" FHD+ (1920×1200), 16:10, Anti-Glare, Non-Touch, 250nits WVA, ComfortView
+Keyboard : Titan Gray English International Backlit Keyboard
+Palmrest : Titan Gray Power Button with Fingerprint Reader
+Color : Platinum Silver
+Battery : 4-Cell, 54WHr (Integrated)
+Adapter : 65 Watt AC Adapter + Power Cord (India)
+Wireless : Intel® Wi-Fi 6E AX211, 2×2, 802.11ax + Bluetooth®
+Carry Case : Dell Essential Backpack 15-ES1520P (Fits laptops up to 15")
+ [In device it shows] DEVICE ID: EAAA0358-AE9D-459D-B456-2B334739A656
+ [In device it shows] PRODUCT ID: 00342-42684-00485-AAOEM
+ [In device it shows] SYSTEM TYPE: 64-bit operating system, x64-based processor
+ EDITION : Windows 11 Home Single Language
+ VERSION : 25H2
+ OS BUILD : 26200.7019
+
+Software & Services:
+Operating System : Windows 11 Home, Single Language (English)
+Office Suite : Microsoft Office Home & Student 2021
+Security Software : McAfee+ Premium (30-day trial), McAfee LiveSafe (1-year, 5 devices)
+System Drivers : Windows System Driver, Wireless Driver
+Additional Software : Dell Cinema Color
+OS Media Kit : Not Included
+
+
+Purchase Details:
+Purchase Date: May 5, 2024 (Received it on or approx.. close to May 10, 2024)
+Invoice Number: 2410662658
+Total Price: ₹67,489.98 (₹57,194.91 + ₹10,295.07 IGST)
+Ship From: Tamil Nadu (TN)
+HSN/SAC Code: 84713010
+
+
+Others:
+Labels: Intel® Core™ i5 Processor Label, Energy Star Label, Regulatory Label
+Documentation: MUI Document (English, Khmer, Bahasa Indonesia, Arabic, Spanish)
+FHD camera:
+Look your best with an FHD resolution camera. When you're ready to disconnect, a manual camera privacy shutter has you covered.
+AI sound-reduction:
+Clear audio with built-in dual microphones and AI that reduces background noise.
+16:9 14-inch laptop
+The display reduces harmful blue light emissions thanks to either Dell ComfortView software or Dell ComfortView hardware solutions.
+Comes with:
+1. SD card reader
+2. USB 3.2 Gen 1 Type-A
+3. Universal Audio Jack
+4. Power jack
+5. HDMI 1.4 
+6. USB 3.2 Gen 1 Type-A
+7. Thunderbolt 4.0 (PowerDelivery & DisplayPort)
+
+Dimensions & Weight
+1. Height: 15.74 mm 
+2. Width: 314.00 mm
+3. Depth: 226.60 mm
+Weight (Minimum): 1.531 kg
+
+
+Manufacturer	Dell
+
